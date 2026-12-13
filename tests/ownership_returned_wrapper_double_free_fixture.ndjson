@@ -1,0 +1,13 @@
+{"record":"program","schema_version":3,"name":"allocator-wrapper-return-double-free","executable_format":"ELF"}
+{"record":"function_begin","name":"main","entry":"0000a000","analysis_eligible":true,"parameters":[],"calls":[{"name":"allocate_custom","entry":"0000b000","external":false},{"name":"drn_buf_release","entry":"EXTERNAL:drn_buf_release","external":true}]}
+{"record":"basic_block","function_entry":"0000a000","id":"0000a000","start":"0000a000","end":"0000a01f","successors":[]}
+{"record":"pcode","function_entry":"0000a000","mnemonic":"CALL","address":"0000a004","output":null,"inputs":[],"call":{"indirect":false,"target_name":"allocate_custom","target_entry":"0000b000","arguments":[],"return_value":{"repr":"buffer","key":"register:0:8","space":"register","offset":"0","size":8}}}
+{"record":"pcode","function_entry":"0000a000","mnemonic":"CALL","address":"0000a008","output":null,"inputs":[],"call":{"indirect":false,"target_name":"drn_buf_release","target_entry":"EXTERNAL:drn_buf_release","arguments":[{"repr":"ctx","key":"const:2:8","space":"const","offset":"2","size":8,"constant":true},{"repr":"buffer","key":"register:0:8","space":"register","offset":"0","size":8}],"return_value":null}}
+{"record":"pcode","function_entry":"0000a000","mnemonic":"CALL","address":"0000a00c","output":null,"inputs":[],"call":{"indirect":false,"target_name":"drn_buf_release","target_entry":"EXTERNAL:drn_buf_release","arguments":[{"repr":"ctx","key":"const:2:8","space":"const","offset":"2","size":8,"constant":true},{"repr":"buffer","key":"register:0:8","space":"register","offset":"0","size":8}],"return_value":null}}
+{"record":"function_end","entry":"0000a000"}
+{"record":"function_begin","name":"allocate_custom","entry":"0000b000","analysis_eligible":true,"parameters":[],"calls":[{"name":"drn_buf_alloc","entry":"EXTERNAL:drn_buf_alloc","external":true}]}
+{"record":"basic_block","function_entry":"0000b000","id":"0000b000","start":"0000b000","end":"0000b00f","successors":[]}
+{"record":"pcode","function_entry":"0000b000","mnemonic":"CALL","address":"0000b004","output":null,"inputs":[],"call":{"indirect":false,"target_name":"drn_buf_alloc","target_entry":"EXTERNAL:drn_buf_alloc","arguments":[{"repr":"size","key":"const:20:8","space":"const","offset":"20","size":8,"constant":true}],"return_value":{"repr":"buffer","key":"register:0:8","space":"register","offset":"0","size":8}}}
+{"record":"pcode","function_entry":"0000b000","mnemonic":"RETURN","address":"0000b008","output":null,"inputs":[{"repr":"buffer","key":"register:0:8","space":"register","offset":"0","size":8}]}
+{"record":"function_end","entry":"0000b000"}
+{"record":"summary","export_quality":{"functions_total":2,"functions_analysis_eligible":2,"pcode_ops_exported":5}}

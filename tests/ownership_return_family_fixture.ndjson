@@ -1,0 +1,12 @@
+{"record":"program","schema_version":3,"name":"interprocedural-return-allocator-family"}
+{"record":"function_begin","name":"main","entry":"00009100","analysis_eligible":true,"parameters":[],"calls":[]}
+{"record":"basic_block","function_entry":"00009100","id":"00009100","start":"00009100","end":"00009120","successors":[]}
+{"record":"pcode","function_entry":"00009100","mnemonic":"CALL","address":"00009104","sequence":0,"output":null,"inputs":[],"call":{"indirect":false,"target_name":"make_cpp_object","target_entry":"00009000","arguments":[],"return_value":{"repr":"obj","key":"register:1:8","space":"register","offset":"1","size":8}}}
+{"record":"pcode","function_entry":"00009100","mnemonic":"CALL","address":"00009108","sequence":0,"output":null,"inputs":[],"call":{"indirect":false,"target_name":"free","target_entry":"EXTERNAL:free","arguments":[{"repr":"obj","key":"register:1:8","space":"register","offset":"1","size":8}],"return_value":null}}
+{"record":"function_end","entry":"00009100"}
+{"record":"function_begin","name":"make_cpp_object","entry":"00009000","analysis_eligible":true,"parameters":[],"calls":[]}
+{"record":"basic_block","function_entry":"00009000","id":"00009000","start":"00009000","end":"00009020","successors":[]}
+{"record":"pcode","function_entry":"00009000","mnemonic":"CALL","address":"00009004","sequence":0,"output":null,"inputs":[],"call":{"indirect":false,"target_name":"operator_new","target_entry":"EXTERNAL:operator_new","arguments":[{"repr":"size","key":"const:10:8","space":"const","offset":"10","size":8,"constant":true}],"return_value":{"repr":"obj","key":"register:0:8","space":"register","offset":"0","size":8}}}
+{"record":"pcode","function_entry":"00009000","mnemonic":"RETURN","address":"00009008","sequence":0,"output":null,"inputs":[{"repr":"obj","key":"register:0:8","space":"register","offset":"0","size":8}]}
+{"record":"function_end","entry":"00009000"}
+{"record":"summary","export_quality":{"functions_total":2,"functions_analysis_eligible":2,"pcode_ops_exported":4}}

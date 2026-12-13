@@ -1,0 +1,7 @@
+{"record":"program","schema_version":3,"name":"heap-ownership"}
+{"record":"function_begin","name":"main","entry":"00004000","analysis_eligible":true,"parameters":[],"calls":[],"basic_blocks":[{"id":"00004000","start":"00004000","end":"00004020","successors":[]}]}
+{"record":"pcode","function_entry":"00004000","mnemonic":"CALL","address":"00004004","sequence":0,"output":null,"inputs":[],"call":{"indirect":false,"target_name":"malloc","target_entry":"EXTERNAL:malloc","arguments":[{"repr":"size","key":"const:10:8","space":"const","offset":"10","size":8,"constant":true}],"return_value":{"repr":"p","key":"register:0:8","space":"register","offset":"0","size":8}}}
+{"record":"pcode","function_entry":"00004000","mnemonic":"CALL","address":"00004008","sequence":0,"output":null,"inputs":[],"call":{"indirect":false,"target_name":"free","target_entry":"EXTERNAL:free","arguments":[{"repr":"p","key":"register:0:8","space":"register","offset":"0","size":8}],"return_value":null}}
+{"record":"pcode","function_entry":"00004000","mnemonic":"CALL","address":"0000400c","sequence":0,"output":null,"inputs":[],"call":{"indirect":false,"target_name":"free","target_entry":"EXTERNAL:free","arguments":[{"repr":"p","key":"register:0:8","space":"register","offset":"0","size":8}],"return_value":null}}
+{"record":"function_end","entry":"00004000"}
+{"record":"summary","export_quality":{"functions_total":1,"functions_analysis_eligible":1,"pcode_ops_exported":3}}

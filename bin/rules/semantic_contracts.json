@@ -1,0 +1,2658 @@
+{
+  "schema_version": 1,
+  "sinks": {
+    "access": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches access() path"
+    },
+    "android_dlopen_ext": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-829"
+      ],
+      "severity": "High",
+      "title": "Untrusted data controls Android native library path"
+    },
+    "asprintf": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-134"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches asprintf() format argument"
+    },
+    "bcopy": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-120"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches bcopy() source"
+    },
+    "bio_new_connect": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-918"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls BIO_new_connect() endpoint"
+    },
+    "bio_new_file": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls BIO_new_file() path"
+    },
+    "boost_archive_load": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-502"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches Boost archive deserialization"
+    },
+    "cbor_load": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-502"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches CBOR deserializer"
+    },
+    "cbor_loads": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-502"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches CBOR deserializer"
+    },
+    "chdir": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data controls process working directory"
+    },
+    "chown": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches chown() path"
+    },
+    "chroot": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls chroot() path"
+    },
+    "connect": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-918"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches outbound connect() destination structure"
+    },
+    "creat": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches creat() path"
+    },
+    "createprocessa": {
+      "args": {
+        "0": "content",
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-78"
+      ],
+      "severity": "High",
+      "title": "Untrusted data controls CreateProcessA() application/command line"
+    },
+    "createprocessw": {
+      "args": {
+        "0": "content",
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-78"
+      ],
+      "severity": "High",
+      "title": "Untrusted data controls CreateProcessW() application/command line"
+    },
+    "curl_slist_append": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-113"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches an outbound HTTP header value"
+    },
+    "dlmopen": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-829",
+        "CWE-426"
+      ],
+      "severity": "High",
+      "title": "Untrusted data controls dlmopen() library path"
+    },
+    "dlopen": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-829",
+        "CWE-426"
+      ],
+      "severity": "High",
+      "title": "Untrusted data controls dlopen() library path"
+    },
+    "dprintf": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-134"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches dprintf() format argument"
+    },
+    "duk_eval": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-95"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches Duktape dynamic evaluation"
+    },
+    "evbuffer_add_printf": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-134"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches libevent response format string"
+    },
+    "evhttp_add_header": {
+      "args": {
+        "1": "content",
+        "2": "content"
+      },
+      "cwe": [
+        "CWE-113"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches HTTP header construction"
+    },
+    "execl": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-73"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls execl() executable path"
+    },
+    "execle": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-426"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls execle() executable path"
+    },
+    "execlp": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-73"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls execlp() executable path"
+    },
+    "execv": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-426",
+        "CWE-78"
+      ],
+      "severity": "High",
+      "title": "Untrusted data controls execv() executable path"
+    },
+    "execve": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-73"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls execve() executable path"
+    },
+    "execveat": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-426",
+        "CWE-78"
+      ],
+      "severity": "High",
+      "title": "Untrusted data controls execveat() executable path"
+    },
+    "execvp": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-73"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls execvp() executable path"
+    },
+    "execvpe": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-426",
+        "CWE-78"
+      ],
+      "severity": "High",
+      "title": "Untrusted data controls execvpe() executable path"
+    },
+    "faccessat": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches faccessat() path"
+    },
+    "faccessat2": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches faccessat2() path"
+    },
+    "fchmodat": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches fchmodat() path"
+    },
+    "fchownat": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls ownership-change path"
+    },
+    "fopen": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches fopen() path"
+    },
+    "fopen64": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches fopen64() path"
+    },
+    "fprintf": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-134"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches fprintf() format argument"
+    },
+    "freopen": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches freopen() path"
+    },
+    "freopen64": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches freopen64() path"
+    },
+    "ftp_putcmd": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-77",
+        "CWE-93"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches an FTP command buffer"
+    },
+    "ftp_send_command": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-77",
+        "CWE-93"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches an FTP command argument"
+    },
+    "getaddrinfo": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-918"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls outbound hostname resolution"
+    },
+    "gethostbyname": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-918"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls hostname resolution"
+    },
+    "gethostbyname2": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-918"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls hostname resolution"
+    },
+    "http_send_header": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-113"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches HTTP header construction"
+    },
+    "httpd_resp_set_hdr": {
+      "args": {
+        "1": "content",
+        "2": "content"
+      },
+      "cwe": [
+        "CWE-113"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches embedded HTTP response header"
+    },
+    "internetconnecta": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-918"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls WinINet destination host"
+    },
+    "internetconnectw": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-918"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls WinINet destination host"
+    },
+    "js_eval": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-95"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches JavaScript dynamic evaluation"
+    },
+    "js_evaluatescript": {
+      "args": {
+        "2": "content"
+      },
+      "cwe": [
+        "CWE-95"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches JavaScript engine evaluation"
+    },
+    "lchown": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches lchown() path"
+    },
+    "ldap_search": {
+      "args": {
+        "3": "content"
+      },
+      "cwe": [
+        "CWE-90"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches LDAP search filter"
+    },
+    "ldap_search_ext": {
+      "args": {
+        "3": "content"
+      },
+      "cwe": [
+        "CWE-90"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches LDAP search filter"
+    },
+    "ldap_search_ext_s": {
+      "args": {
+        "3": "content"
+      },
+      "cwe": [
+        "CWE-90"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches LDAP search filter"
+    },
+    "link": {
+      "args": {
+        "0": "content",
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches link() path arguments"
+    },
+    "linkat": {
+      "args": {
+        "1": "content",
+        "3": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches linkat() path arguments"
+    },
+    "loadlibrarya": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-829"
+      ],
+      "severity": "High",
+      "title": "Untrusted data controls LoadLibraryA() module path"
+    },
+    "loadlibraryw": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-829"
+      ],
+      "severity": "High",
+      "title": "Untrusted data controls LoadLibraryW() module path"
+    },
+    "lstat": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches lstat() path"
+    },
+    "lstrcat": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-120"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches lstrcat() source"
+    },
+    "lstrcpy": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-120"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches lstrcpy() source"
+    },
+    "lual_dostring": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-95"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches Lua dynamic evaluation"
+    },
+    "lual_loadstring": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-95"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches Lua dynamic code compilation"
+    },
+    "memcpy": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-120"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches memcpy() source"
+    },
+    "memmove": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-120"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches memmove() source"
+    },
+    "mempcpy": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-120"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches mempcpy() source"
+    },
+    "mg_http_reply": {
+      "args": {
+        "2": "content"
+      },
+      "cwe": [
+        "CWE-79",
+        "CWE-134"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches embedded HTTP response formatter"
+    },
+    "mg_printf": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-134",
+        "CWE-79"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches embedded HTTP response format string"
+    },
+    "mkdir": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches mkdir() path"
+    },
+    "mkdirat": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches mkdirat() path"
+    },
+    "mkfifo": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches mkfifo() path"
+    },
+    "mkfifoat": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches mkfifoat() path"
+    },
+    "modbus_mask_write_register": {
+      "args": {
+        "1": "value",
+        "2": "value",
+        "3": "value"
+      },
+      "cwe": [
+        "CWE-862",
+        "CWE-284"
+      ],
+      "severity": "Medium",
+      "title": "External data reaches a Modbus mask-write operation"
+    },
+    "modbus_send_raw_request": {
+      "args": {
+        "1": "content",
+        "2": "value"
+      },
+      "cwe": [
+        "CWE-862",
+        "CWE-284"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches a raw Modbus request sent to a remote device"
+    },
+    "modbus_write_and_read_registers": {
+      "args": {
+        "1": "value",
+        "2": "value",
+        "3": "content"
+      },
+      "cwe": [
+        "CWE-862",
+        "CWE-284"
+      ],
+      "severity": "Medium",
+      "title": "External data reaches a Modbus combined write/read operation"
+    },
+    "modbus_write_bit": {
+      "args": {
+        "1": "value",
+        "2": "value"
+      },
+      "cwe": [
+        "CWE-862",
+        "CWE-284"
+      ],
+      "severity": "Medium",
+      "title": "External data reaches a Modbus coil write"
+    },
+    "modbus_write_bits": {
+      "args": {
+        "1": "value",
+        "2": "value",
+        "3": "content"
+      },
+      "cwe": [
+        "CWE-862",
+        "CWE-284"
+      ],
+      "severity": "Medium",
+      "title": "External data reaches a Modbus multi-coil write"
+    },
+    "modbus_write_register": {
+      "args": {
+        "1": "value",
+        "2": "value"
+      },
+      "cwe": [
+        "CWE-862",
+        "CWE-284"
+      ],
+      "severity": "Medium",
+      "title": "External data reaches a Modbus register address/value write"
+    },
+    "modbus_write_registers": {
+      "args": {
+        "1": "value",
+        "2": "value",
+        "3": "content"
+      },
+      "cwe": [
+        "CWE-862",
+        "CWE-284"
+      ],
+      "severity": "Medium",
+      "title": "External data reaches a Modbus multiple-register write"
+    },
+    "mosquitto_publish": {
+      "args": {
+        "2": "content"
+      },
+      "cwe": [
+        "CWE-862"
+      ],
+      "severity": "Low",
+      "title": "External data controls an MQTT publish topic"
+    },
+    "mosquitto_publish_v5": {
+      "args": {
+        "2": "content"
+      },
+      "cwe": [
+        "CWE-862"
+      ],
+      "severity": "Low",
+      "title": "External data controls an MQTT v5 publish topic"
+    },
+    "mqttclient_publish": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-862"
+      ],
+      "severity": "Low",
+      "title": "External data controls an MQTT publish topic"
+    },
+    "mqttclient_publish5": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-862"
+      ],
+      "severity": "Low",
+      "title": "External data controls an MQTT v5 publish topic"
+    },
+    "mqttclient_publishmessage": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-862"
+      ],
+      "severity": "Low",
+      "title": "External data controls an MQTT publishMessage topic"
+    },
+    "mqttclient_publishmessage5": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-862"
+      ],
+      "severity": "Low",
+      "title": "External data controls an MQTT v5 publishMessage topic"
+    },
+    "mqttclient_subscribe": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-862"
+      ],
+      "severity": "Low",
+      "title": "External data controls an MQTT subscription topic"
+    },
+    "mqttclient_subscribe5": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-862"
+      ],
+      "severity": "Low",
+      "title": "External data controls an MQTT v5 subscription topic"
+    },
+    "msgpack_unpack": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-502"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches MessagePack deserializer"
+    },
+    "msgpack_unpackb": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-502"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches MessagePack deserializer"
+    },
+    "mustache_render": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-1336"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches template rendering context"
+    },
+    "mysql_query": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-89"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches mysql_query() SQL query"
+    },
+    "mysql_real_query": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-89"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches MySQL query text"
+    },
+    "mysql_stmt_prepare": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-89"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches MySQL prepared-statement query text"
+    },
+    "ngx_http_set_content_type": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-113"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches HTTP response metadata"
+    },
+    "open": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches open() path"
+    },
+    "open64": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches open64() path"
+    },
+    "openat": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches openat() path"
+    },
+    "openat2": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches openat2() path"
+    },
+    "openat64": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches openat64() path"
+    },
+    "opendir": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches opendir() path"
+    },
+    "pcre2_compile": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-1333"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls PCRE2 pattern"
+    },
+    "pcre2_compile_16": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-1333"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls PCRE2 pattern"
+    },
+    "pcre2_compile_32": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-1333"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls PCRE2 pattern"
+    },
+    "pcre2_compile_8": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-1333"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls PCRE2 pattern"
+    },
+    "pcre_compile": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-1333"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls PCRE pattern"
+    },
+    "pickle_load": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-502"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches pickle deserialization"
+    },
+    "pickle_loads": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-502"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches pickle deserialization"
+    },
+    "popen": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-78"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches popen() command string"
+    },
+    "posix_spawn": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-426"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls posix_spawn() executable path"
+    },
+    "posix_spawn_file_actions_addopen": {
+      "args": {
+        "2": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls a path opened by a spawned process"
+    },
+    "posix_spawnp": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-426"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls posix_spawnp() executable path"
+    },
+    "pqexec": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-89"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches PQexec() SQL query"
+    },
+    "pqexecparams": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-89"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches PostgreSQL query text"
+    },
+    "printf": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-134"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches printf() format argument"
+    },
+    "protobuf_c_message_unpack": {
+      "args": {
+        "2": "content"
+      },
+      "cwe": [
+        "CWE-502"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches protobuf-c message decoder"
+    },
+    "pyrun_simplestring": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-94"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches Python C-API code execution"
+    },
+    "pyrun_string": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-94"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches Python C-API code execution"
+    },
+    "re_compile": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-1333"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls regular-expression pattern"
+    },
+    "realpath": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches realpath() path input"
+    },
+    "rediscommand": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-77"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches Redis command format"
+    },
+    "rediscommandargv": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-77"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches Redis command argument vector"
+    },
+    "regcomp": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-1333"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls POSIX regular-expression pattern"
+    },
+    "remove": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches remove() path"
+    },
+    "rename": {
+      "args": {
+        "0": "content",
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches rename() path"
+    },
+    "renameat": {
+      "args": {
+        "1": "content",
+        "3": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches renameat() path arguments"
+    },
+    "renameat2": {
+      "args": {
+        "1": "content",
+        "3": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches renameat2() path arguments"
+    },
+    "renameatx_np": {
+      "args": {
+        "1": "content",
+        "3": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches renameatx_np() path arguments"
+    },
+    "rmdir": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches rmdir() path"
+    },
+    "setxattr": {
+      "args": {
+        "0": "content",
+        "1": "content",
+        "2": "content"
+      },
+      "cwe": [
+        "CWE-73"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches extended-attribute path/name/value"
+    },
+    "shellexecutea": {
+      "args": {
+        "2": "content",
+        "3": "content"
+      },
+      "cwe": [
+        "CWE-78"
+      ],
+      "severity": "High",
+      "title": "Untrusted data controls ShellExecuteA() parameters"
+    },
+    "shellexecutew": {
+      "args": {
+        "2": "content",
+        "3": "content"
+      },
+      "cwe": [
+        "CWE-78"
+      ],
+      "severity": "High",
+      "title": "Untrusted data controls ShellExecuteW() parameters"
+    },
+    "smtp_send_command": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-77",
+        "CWE-93"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches an SMTP command argument"
+    },
+    "smtp_write": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-93",
+        "CWE-113"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches raw SMTP output"
+    },
+    "smtp_write_command": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-77",
+        "CWE-93"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches an SMTP command buffer"
+    },
+    "snprintf": {
+      "args": {
+        "2": "content"
+      },
+      "cwe": [
+        "CWE-134"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches snprintf() format argument"
+    },
+    "sprintf": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-134"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches sprintf() format argument"
+    },
+    "sql_execdirect": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-89"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches SQLExecDirect query text"
+    },
+    "sqlite3_exec": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-89"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches SQLite query text"
+    },
+    "sqlite3_exec64": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-89"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches SQLite query text"
+    },
+    "sqlite3_prepare_v2": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-89"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches SQLite prepared query text"
+    },
+    "sqlite3_prepare_v3": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-89"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches SQLite prepared query text"
+    },
+    "sqlprepare": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-89"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches SQLPrepare query text"
+    },
+    "stat": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches stat() path"
+    },
+    "stat64": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches stat64() path"
+    },
+    "stpcpy": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-120"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches stpcpy() source"
+    },
+    "strcat": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-120"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches unbounded strcat() source"
+    },
+    "strcpy": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-120"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches unbounded strcpy() source"
+    },
+    "strncat": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-120"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches strncat() source"
+    },
+    "strncpy": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-120",
+        "CWE-170"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches strncpy() source; verify size and NUL termination"
+    },
+    "symlink": {
+      "args": {
+        "0": "content",
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches symlink() path arguments"
+    },
+    "symlinkat": {
+      "args": {
+        "0": "content",
+        "2": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches symlinkat() path arguments"
+    },
+    "syslog": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-134"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches syslog() format argument"
+    },
+    "system": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-78"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches system() command string"
+    },
+    "telnet_send": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-77",
+        "CWE-319"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches a Telnet command stream"
+    },
+    "telnet_write": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-77",
+        "CWE-319"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches raw Telnet output"
+    },
+    "unlink": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches unlink() path"
+    },
+    "unlinkat": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches unlinkat() path"
+    },
+    "unserialize": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-502"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches object deserialization"
+    },
+    "vasprintf": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-134"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches vasprintf() format argument"
+    },
+    "vdprintf": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-134"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches vdprintf() format argument"
+    },
+    "vfprintf": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-134"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches vfprintf() format argument"
+    },
+    "vprintf": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-134"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches vprintf() format argument"
+    },
+    "vsnprintf": {
+      "args": {
+        "2": "content"
+      },
+      "cwe": [
+        "CWE-134"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches vsnprintf() format argument"
+    },
+    "vsprintf": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-134"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches vsprintf() format argument"
+    },
+    "vsyslog": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-134"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches vsyslog() format argument"
+    },
+    "wcscat": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-120"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches wcscat() source"
+    },
+    "wcscpy": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-120"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches wcscpy() source"
+    },
+    "wcsncat": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-120"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches wcsncat() source"
+    },
+    "webswrite": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-79",
+        "CWE-134"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches embedded web response formatting"
+    },
+    "winexec": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-78"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches WinExec() command string"
+    },
+    "winhttpconnect": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-918"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls WinHTTP destination host"
+    },
+    "winhttpopenrequest": {
+      "args": {
+        "2": "content"
+      },
+      "cwe": [
+        "CWE-918"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data controls WinHTTP request path"
+    },
+    "wmemcpy": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-120"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches wmemcpy() source"
+    },
+    "wmemmove": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-120"
+      ],
+      "severity": "Low",
+      "title": "Untrusted data reaches wmemmove() source"
+    },
+    "wordexp": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-78"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches wordexp() shell expansion input"
+    },
+    "xmlctxtreadmemory": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-611"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted XML reaches libxml2 context parser"
+    },
+    "xmlreadfile": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-22",
+        "CWE-611"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted path controls libxml2 XML input"
+    },
+    "xmlreadmemory": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-611"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted XML reaches libxml2 memory parser"
+    },
+    "xmlxpathcompiledeval": {
+      "args": {
+        "1": "content"
+      },
+      "cwe": [
+        "CWE-643"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches compiled XPath evaluation"
+    },
+    "xmlxpatheval": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-643"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches XPath expression"
+    },
+    "xmlxpathevalexpression": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-643"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches XPath expression"
+    },
+    "yaml_load": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-502"
+      ],
+      "severity": "High",
+      "title": "Untrusted data reaches YAML object loader"
+    },
+    "yaml_load_file": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-502",
+        "CWE-22"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted path controls YAML object loader"
+    },
+    "yaml_parser_load": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-502"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches YAML parser object construction"
+    },
+    "yaml_parser_load_file": {
+      "args": {
+        "0": "content"
+      },
+      "cwe": [
+        "CWE-502"
+      ],
+      "severity": "Medium",
+      "title": "Untrusted data reaches YAML parser file loader"
+    }
+  },
+  "sources": {
+    "archive_entry_pathname": {
+      "return_value": true
+    },
+    "archive_read_data": {
+      "memory_args": [
+        1
+      ]
+    },
+    "archive_read_data_block": {
+      "memory_args": [
+        1
+      ]
+    },
+    "bio_gets": {
+      "memory_args": [
+        1
+      ]
+    },
+    "bio_read": {
+      "memory_args": [
+        1
+      ]
+    },
+    "bio_read_ex": {
+      "memory_args": [
+        1
+      ]
+    },
+    "blobmsg_get_string": {
+      "return_value": true
+    },
+    "blobmsg_get_u32": {
+      "return_value": true
+    },
+    "cgi_get_var": {
+      "return_value": true
+    },
+    "cgi_getenv": {
+      "return_value": true
+    },
+    "cjson_getarrayitem": {
+      "return_value": true
+    },
+    "cjson_getobjectitem": {
+      "return_value": true
+    },
+    "cjson_getstringvalue": {
+      "return_value": true
+    },
+    "cjson_parse": {
+      "return_value": true
+    },
+    "coap_get_data": {
+      "memory_args": [
+        1
+      ]
+    },
+    "coap_get_data_large": {
+      "memory_args": [
+        1
+      ]
+    },
+    "config_get": {
+      "return_value": true
+    },
+    "console_read": {
+      "memory_args": [
+        1
+      ]
+    },
+    "dbus_message_iter_get_basic": {
+      "memory_args": [
+        1
+      ]
+    },
+    "dbus_message_iter_get_fixed_array": {
+      "memory_args": [
+        1
+      ]
+    },
+    "dtlsv1_listen": {
+      "memory_args": [
+        1
+      ]
+    },
+    "esp_http_client_get_header": {
+      "return_value": true
+    },
+    "esp_http_client_read": {
+      "memory_args": [
+        1
+      ]
+    },
+    "esp_http_server_get_header": {
+      "return_value": true
+    },
+    "esp_http_server_get_query": {
+      "return_value": true
+    },
+    "esp_ota_read": {
+      "memory_args": [
+        1
+      ]
+    },
+    "esp_partition_read": {
+      "memory_args": [
+        2
+      ]
+    },
+    "esp_tls_conn_read": {
+      "memory_args": [
+        1
+      ]
+    },
+    "evhttp_find_header": {
+      "return_value": true
+    },
+    "evhttp_request_get_input_buffer": {
+      "return_value": true
+    },
+    "fgetc": {
+      "return_value": true
+    },
+    "fgets": {
+      "memory_args": [
+        0
+      ]
+    },
+    "fgetws": {
+      "memory_args": [
+        0
+      ]
+    },
+    "fgetxattr": {
+      "memory_args": [
+        2
+      ]
+    },
+    "flash_read": {
+      "memory_args": [
+        1
+      ]
+    },
+    "flash_read_data": {
+      "memory_args": [
+        1
+      ]
+    },
+    "form_get_value": {
+      "return_value": true
+    },
+    "fread": {
+      "memory_args": [
+        0
+      ]
+    },
+    "fread_unlocked": {
+      "memory_args": [
+        0
+      ]
+    },
+    "fscanf": {
+      "memory_args_from": 2
+    },
+    "getc": {
+      "return_value": true
+    },
+    "getchar": {
+      "return_value": true
+    },
+    "getcwd": {
+      "memory_args": [
+        0
+      ]
+    },
+    "getdelim": {
+      "memory_args": [
+        0
+      ]
+    },
+    "getenv": {
+      "return_value": true
+    },
+    "getenv_r": {
+      "memory_args": [
+        2
+      ]
+    },
+    "getline": {
+      "memory_args": [
+        0
+      ]
+    },
+    "getline_unlocked": {
+      "memory_args": [
+        0
+      ]
+    },
+    "getpass": {
+      "return_value": true
+    },
+    "gets": {
+      "memory_args": [
+        0
+      ]
+    },
+    "getwchar": {
+      "return_value": true
+    },
+    "getxattr": {
+      "memory_args": [
+        2
+      ]
+    },
+    "gnutls_record_recv": {
+      "memory_args": [
+        1
+      ]
+    },
+    "gnutls_record_recv_seq": {
+      "memory_args": [
+        1
+      ]
+    },
+    "hal_i2c_master_receive": {
+      "memory_args": [
+        2
+      ]
+    },
+    "hal_i2c_slave_receive": {
+      "memory_args": [
+        1
+      ]
+    },
+    "hal_spi_receive": {
+      "memory_args": [
+        1
+      ]
+    },
+    "hal_spi_receive_dma": {
+      "memory_args": [
+        1
+      ]
+    },
+    "hal_spi_receive_it": {
+      "memory_args": [
+        1
+      ]
+    },
+    "hal_uart_receive": {
+      "memory_args": [
+        1
+      ]
+    },
+    "hal_uart_receive_dma": {
+      "memory_args": [
+        1
+      ]
+    },
+    "hal_uart_receive_it": {
+      "memory_args": [
+        1
+      ]
+    },
+    "hal_uartex_receivetoidle": {
+      "memory_args": [
+        1
+      ]
+    },
+    "http_get_parameter": {
+      "return_value": true
+    },
+    "http_parser_execute": {
+      "memory_args": [
+        2
+      ]
+    },
+    "http_parser_url": {
+      "memory_args": [
+        1
+      ]
+    },
+    "httpd_get_var": {
+      "memory_args": [
+        2
+      ]
+    },
+    "httpd_query_key_value": {
+      "memory_args": [
+        2
+      ]
+    },
+    "httpd_req_get_hdr_value": {
+      "return_value": true
+    },
+    "httpd_req_get_hdr_value_str": {
+      "memory_args": [
+        2
+      ]
+    },
+    "httpd_req_get_url_query": {
+      "return_value": true
+    },
+    "httpd_req_get_url_query_str": {
+      "memory_args": [
+        1
+      ]
+    },
+    "httpd_resp_get_hdr_value_str": {
+      "memory_args": [
+        2
+      ]
+    },
+    "i2c_master_recv": {
+      "memory_args": [
+        2
+      ]
+    },
+    "json_loadb": {
+      "return_value": true
+    },
+    "json_loads": {
+      "return_value": true
+    },
+    "json_object_get_string": {
+      "return_value": true
+    },
+    "k_fifo_get": {
+      "return_value": true
+    },
+    "k_msgq_get": {
+      "memory_args": [
+        1
+      ]
+    },
+    "lgetxattr": {
+      "memory_args": [
+        2
+      ]
+    },
+    "libssh2_channel_read": {
+      "memory_args": [
+        1
+      ]
+    },
+    "libssh2_channel_read_ex": {
+      "memory_args": [
+        2
+      ]
+    },
+    "listxattr": {
+      "memory_args": [
+        1
+      ]
+    },
+    "llhttp_execute": {
+      "memory_args": [
+        1
+      ]
+    },
+    "lwip_read": {
+      "memory_args": [
+        1
+      ]
+    },
+    "lwip_recv": {
+      "memory_args": [
+        1
+      ]
+    },
+    "lwip_recvfrom": {
+      "memory_args": [
+        1
+      ]
+    },
+    "lws_get_urlarg_by_name": {
+      "memory_args": [
+        2
+      ]
+    },
+    "lws_hdr_copy": {
+      "memory_args": [
+        1
+      ]
+    },
+    "mbedtls_net_recv": {
+      "memory_args": [
+        1
+      ]
+    },
+    "mbedtls_net_recv_timeout": {
+      "memory_args": [
+        1
+      ]
+    },
+    "mbedtls_ssl_read": {
+      "memory_args": [
+        1
+      ]
+    },
+    "mg_get_cookie": {
+      "memory_args": [
+        2
+      ]
+    },
+    "mg_get_var": {
+      "memory_args": [
+        3
+      ]
+    },
+    "mg_http_get_header": {
+      "return_value": true
+    },
+    "mg_http_get_var": {
+      "memory_args": [
+        3
+      ]
+    },
+    "mg_read": {
+      "memory_args": [
+        1
+      ]
+    },
+    "mhd_lookup_connection_value": {
+      "return_value": true
+    },
+    "mhd_post_process": {
+      "memory_args": [
+        1
+      ]
+    },
+    "modbus_read_bits": {
+      "memory_args": [
+        3
+      ]
+    },
+    "modbus_read_input_bits": {
+      "memory_args": [
+        3
+      ]
+    },
+    "modbus_read_input_registers": {
+      "memory_args": [
+        3
+      ]
+    },
+    "modbus_read_registers": {
+      "memory_args": [
+        3
+      ]
+    },
+    "modbus_receive": {
+      "memory_args": [
+        1
+      ]
+    },
+    "modbus_receive_confirmation": {
+      "memory_args": [
+        1
+      ]
+    },
+    "modbus_write_and_read_registers": {
+      "memory_args": [
+        6
+      ]
+    },
+    "mongoose_get_var": {
+      "memory_args": [
+        3
+      ]
+    },
+    "mq_receive": {
+      "memory_args": [
+        1
+      ]
+    },
+    "mq_timedreceive": {
+      "memory_args": [
+        1
+      ]
+    },
+    "mqttclient_receive": {
+      "memory_args": [
+        1,
+        2,
+        3
+      ]
+    },
+    "msgrcv": {
+      "memory_args": [
+        1
+      ]
+    },
+    "net_read": {
+      "memory_args": [
+        1
+      ]
+    },
+    "nrfx_twim_rx": {
+      "memory_args": [
+        2
+      ]
+    },
+    "nrfx_uarte_rx": {
+      "memory_args": [
+        1
+      ]
+    },
+    "nvram_get": {
+      "return_value": true
+    },
+    "nvram_safe_get": {
+      "return_value": true
+    },
+    "nvs_get_blob": {
+      "memory_args": [
+        2
+      ]
+    },
+    "pread": {
+      "memory_args": [
+        1
+      ]
+    },
+    "pread64": {
+      "memory_args": [
+        1
+      ]
+    },
+    "read": {
+      "memory_args": [
+        1
+      ]
+    },
+    "readline": {
+      "return_value": true
+    },
+    "readline_alloc": {
+      "return_value": true
+    },
+    "readlink": {
+      "memory_args": [
+        1
+      ]
+    },
+    "readlinkat": {
+      "memory_args": [
+        2
+      ]
+    },
+    "recv": {
+      "memory_args": [
+        1
+      ]
+    },
+    "recvfrom": {
+      "memory_args": [
+        1
+      ]
+    },
+    "request_get_header": {
+      "return_value": true
+    },
+    "request_get_parameter": {
+      "return_value": true
+    },
+    "rtos_stream_receive": {
+      "memory_args": [
+        1
+      ]
+    },
+    "scanf": {
+      "memory_args_from": 1
+    },
+    "secure_getenv": {
+      "return_value": true
+    },
+    "serial_read": {
+      "memory_args": [
+        1
+      ]
+    },
+    "socket_read": {
+      "memory_args": [
+        1
+      ]
+    },
+    "spi_flash_read": {
+      "memory_args": [
+        1
+      ]
+    },
+    "spi_read": {
+      "memory_args": [
+        1
+      ]
+    },
+    "ssh_channel_read": {
+      "memory_args": [
+        1
+      ]
+    },
+    "ssl_peek": {
+      "memory_args": [
+        1
+      ]
+    },
+    "ssl_read": {
+      "memory_args": [
+        1
+      ]
+    },
+    "ssl_read_early_data": {
+      "memory_args": [
+        1
+      ]
+    },
+    "ssl_read_ex": {
+      "memory_args": [
+        1
+      ]
+    },
+    "uart_read_bytes": {
+      "memory_args": [
+        1
+      ]
+    },
+    "ubus_get_request_data": {
+      "return_value": true
+    },
+    "ubus_request_get_object": {
+      "return_value": true
+    },
+    "uci_get_value": {
+      "return_value": true
+    },
+    "unzip_read_current_file": {
+      "memory_args": [
+        1
+      ]
+    },
+    "unzreadcurrentfile": {
+      "memory_args": [
+        1
+      ]
+    },
+    "webs_get_env": {
+      "return_value": true
+    },
+    "webs_get_var": {
+      "return_value": true
+    },
+    "websgetvar": {
+      "return_value": true
+    },
+    "wgetch": {
+      "return_value": true
+    },
+    "wolfssl_read": {
+      "memory_args": [
+        1
+      ]
+    },
+    "wolfssl_read_ex": {
+      "memory_args": [
+        1
+      ]
+    },
+    "wolfssl_recv": {
+      "memory_args": [
+        1
+      ]
+    },
+    "xmessagebuffer_receive": {
+      "memory_args": [
+        1
+      ]
+    },
+    "xmlctxtreadmemory": {
+      "return_value": true
+    },
+    "xmlreadmemory": {
+      "return_value": true
+    },
+    "xqueue_receive": {
+      "memory_args": [
+        1
+      ]
+    },
+    "xstreambuffer_receive": {
+      "memory_args": [
+        1
+      ]
+    },
+    "zip_entry_name": {
+      "return_value": true
+    },
+    "zip_fread": {
+      "memory_args": [
+        1
+      ]
+    },
+    "zmq_msg_recv": {
+      "memory_args": [
+        1
+      ]
+    },
+    "zmq_recv": {
+      "memory_args": [
+        1
+      ]
+    }
+  },
+  "allocators": {
+    "drn_buf_alloc": {
+      "family": "drn-buffer-heap"
+    },
+    "drn_buf_alloc_array": {
+      "family": "drn-buffer-heap"
+    }
+  },
+  "releases": {
+    "drn_buf_release": {
+      "family": "drn-buffer-heap",
+      "pointer_arg": 1
+    }
+  },
+  "async_retains": {
+    "drn_async_submit": {
+      "pointer_args": [
+        1
+      ],
+      "completion_api": "drn_async_wait"
+    }
+  },
+  "async_completions": {
+    "drn_async_wait": {
+      "pointer_arg": 1
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{"record":"program","schema_version":3,"name":"feasible-uaf-path"}
+{"record":"function_begin","name":"main","entry":"00007000","analysis_eligible":true,"parameters":[],"calls":[]}
+{"record":"basic_block","function_entry":"00007000","id":"00007000","start":"00007000","end":"0000702f","successors":[]}
+{"record":"pcode","function_entry":"00007000","mnemonic":"CALL","address":"00007004","sequence":0,"output":null,"inputs":[],"call":{"indirect":false,"target_name":"malloc","target_entry":"EXTERNAL:malloc","arguments":[{"repr":"size","key":"const:10:8","space":"const","offset":"10","size":8,"constant":true}],"return_value":{"repr":"p","key":"register:0:8","space":"register","offset":"0","size":8}}}
+{"record":"pcode","function_entry":"00007000","mnemonic":"CALL","address":"00007008","sequence":0,"output":null,"inputs":[],"call":{"indirect":false,"target_name":"realloc","target_entry":"EXTERNAL:realloc","arguments":[{"repr":"p","key":"register:0:8","space":"register","offset":"0","size":8},{"repr":"new_size","key":"const:20:8","space":"const","offset":"20","size":8,"constant":true}],"return_value":{"repr":"p_new","key":"register:1:8","space":"register","offset":"1","size":8}}}
+{"record":"pcode","function_entry":"00007000","mnemonic":"COPY","address":"0000700c","sequence":0,"output":{"repr":"copy","key":"unique:1:8","space":"unique","offset":"1","size":8},"inputs":[{"repr":"p","key":"register:0:8","space":"register","offset":"0","size":8}]}
+{"record":"function_end","entry":"00007000"}
+{"record":"summary","export_quality":{"functions_total":1,"functions_analysis_eligible":1,"pcode_ops_exported":3}}

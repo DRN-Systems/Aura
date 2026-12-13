@@ -1,0 +1,10 @@
+{"record":"program","schema_version":3,"name":"pointer-return"}
+{"record":"function_begin","name":"main","entry":"00001000","analysis_eligible":true,"parameters":[],"calls":[],"basic_blocks":[{"id":"00001000","start":"00001000","end":"00001040","successors":[]}]}
+{"record":"pcode","function_entry":"00001000","mnemonic":"CALL","address":"00001004","sequence":0,"output":null,"inputs":[],"call":{"indirect":false,"target_name":"getenv","target_entry":"EXTERNAL:getenv","arguments":[{"repr":"name","key":"const:0:8","space":"const","offset":"0","size":8,"constant":true}],"return_value":{"repr":"env","key":"register:0:8","space":"register","offset":"0","size":8}}}
+{"record":"pcode","function_entry":"00001000","mnemonic":"CALL","address":"00001008","sequence":0,"output":null,"inputs":[],"call":{"indirect":false,"target_name":"identity_ptr","target_entry":"00002000","arguments":[{"repr":"env","key":"register:0:8","space":"register","offset":"0","size":8}],"return_value":{"repr":"returned","key":"register:1:8","space":"register","offset":"0","size":8}}}
+{"record":"pcode","function_entry":"00001000","mnemonic":"CALL","address":"0000100c","sequence":0,"output":null,"inputs":[],"call":{"indirect":false,"target_name":"system","target_entry":"EXTERNAL:system","arguments":[{"repr":"returned","key":"register:1:8","space":"register","offset":"0","size":8}],"return_value":null}}
+{"record":"function_end","entry":"00001000"}
+{"record":"function_begin","name":"identity_ptr","entry":"00002000","analysis_eligible":true,"parameters":[{"name":"p","storage_varnodes":[{"repr":"p","key":"register:0:8","space":"register","offset":"0","size":8}]}],"calls":[],"basic_blocks":[{"id":"00002000","start":"00002000","end":"00002008","successors":[]}]}
+{"record":"pcode","function_entry":"00002000","mnemonic":"RETURN","address":"00002004","sequence":0,"output":null,"inputs":[{"repr":"p","key":"register:0:8","space":"register","offset":"0","size":8}]}
+{"record":"function_end","entry":"00002000"}
+{"record":"summary","export_quality":{"functions_total":2,"functions_analysis_eligible":2,"pcode_ops_exported":4}}

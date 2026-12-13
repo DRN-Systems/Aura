@@ -1,0 +1,11 @@
+{"record":"program","schema_version":3,"name":"mutually-exclusive-heap-releases"}
+{"record":"function_begin","name":"main","entry":"00005000","analysis_eligible":true,"parameters":[],"calls":[]}
+{"record":"basic_block","function_entry":"00005000","id":"00005000","start":"00005000","end":"0000500f","successors":["00005010","00005020"]}
+{"record":"basic_block","function_entry":"00005000","id":"00005010","start":"00005010","end":"0000501f","successors":["00005030"]}
+{"record":"basic_block","function_entry":"00005000","id":"00005020","start":"00005020","end":"0000502f","successors":["00005030"]}
+{"record":"basic_block","function_entry":"00005000","id":"00005030","start":"00005030","end":"0000503f","successors":[]}
+{"record":"pcode","function_entry":"00005000","mnemonic":"CALL","address":"00005004","sequence":0,"output":null,"inputs":[],"call":{"indirect":false,"target_name":"malloc","target_entry":"EXTERNAL:malloc","arguments":[{"repr":"size","key":"const:10:8","space":"const","offset":"10","size":8,"constant":true}],"return_value":{"repr":"p","key":"register:0:8","space":"register","offset":"0","size":8}}}
+{"record":"pcode","function_entry":"00005000","mnemonic":"CALL","address":"00005014","sequence":0,"output":null,"inputs":[],"call":{"indirect":false,"target_name":"free","target_entry":"EXTERNAL:free","arguments":[{"repr":"p","key":"register:0:8","space":"register","offset":"0","size":8}],"return_value":null}}
+{"record":"pcode","function_entry":"00005000","mnemonic":"CALL","address":"00005024","sequence":0,"output":null,"inputs":[],"call":{"indirect":false,"target_name":"free","target_entry":"EXTERNAL:free","arguments":[{"repr":"p","key":"register:0:8","space":"register","offset":"0","size":8}],"return_value":null}}
+{"record":"function_end","entry":"00005000"}
+{"record":"summary","export_quality":{"functions_total":1,"functions_analysis_eligible":1,"pcode_ops_exported":3}}
